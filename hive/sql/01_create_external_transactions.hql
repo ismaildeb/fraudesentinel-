@@ -1,0 +1,45 @@
+CREATE DATABASE IF NOT EXISTS fraud_dw;
+
+USE fraud_dw;
+
+CREATE EXTERNAL TABLE IF NOT EXISTS transactions_parquet (
+  transaction_id STRING,
+  `Time` DOUBLE,
+  `Amount` DOUBLE,
+  `Class` INT,
+  V1 DOUBLE,
+  V2 DOUBLE,
+  V3 DOUBLE,
+  V4 DOUBLE,
+  V5 DOUBLE,
+  V6 DOUBLE,
+  V7 DOUBLE,
+  V8 DOUBLE,
+  V9 DOUBLE,
+  V10 DOUBLE,
+  V11 DOUBLE,
+  V12 DOUBLE,
+  V13 DOUBLE,
+  V14 DOUBLE,
+  V15 DOUBLE,
+  V16 DOUBLE,
+  V17 DOUBLE,
+  V18 DOUBLE,
+  V19 DOUBLE,
+  V20 DOUBLE,
+  V21 DOUBLE,
+  V22 DOUBLE,
+  V23 DOUBLE,
+  V24 DOUBLE,
+  V25 DOUBLE,
+  V26 DOUBLE,
+  V27 DOUBLE,
+  V28 DOUBLE,
+  event_ts TIMESTAMP,
+  hour_of_day INT,
+  day_of_week INT,
+  Amount_scaled DOUBLE
+)
+STORED AS PARQUET
+LOCATION '/data/parquet/transactions';
+
